@@ -90,7 +90,9 @@ def solicitar_dados_armazenado_vetor():
         if numeros[i] % 2 == 0:
             quantidade_pares += 1
 
-    print("Quantidade de pares: " + str(quantidade_pares))
-    print("Soma: " + str(soma))
+    print("Quantidade de pares:", quantidade_pares)
+    print("Soma:", soma)
 
-solicitar_dados_armazenado_vetor()
+
+
+    solicitar_dados_armazenado_vetor()
