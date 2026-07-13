@@ -101,13 +101,12 @@ def exercicio_04_soma():
 def exercicio05():
     nomes = []
 
-    nomes.append("Guilherme")
-    nomes.append("Gabriela")
+    nomes.append("Ana")
+    nomes.append("Carlos")
     nomes.append("Maria")
-    nomes.append("Alice")
+    nomes.append("João")
 
-    print(f"Nomes cadastrados: {nomes}")
-
+    print(f"nomes: {nomes}")
 
 
 
@@ -402,7 +401,7 @@ def exercicio13():
         print("Situação: Reprovado")
 
 
-exercicio01()
+exercicio13()
 
 
 
