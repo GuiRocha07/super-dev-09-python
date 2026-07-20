@@ -285,11 +285,6 @@ def exercicio08():
 
     # 9. Apresentar a média final
     print(f"Média final: {media}")
-
-
-#Ex.9 - Percorrendo um vetor de nomes
-#--------------------------------------------------
-
 #Função:
 #exercicio09
 
@@ -401,7 +396,7 @@ def exercicio13():
         print("Situação: Reprovado")
 
 
-exercicio13()
+exercicio09()
 
 
 

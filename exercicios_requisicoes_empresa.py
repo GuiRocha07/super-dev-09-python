@@ -55,7 +55,7 @@ def cadastrar_empresa():
 
 
     empresa = {
-        "nome": "Empresa du GuiLerme",
+        "nome": "Empresa do Guilherme",
         "cnpj": "123456780020199"
     }
 
@@ -97,7 +97,7 @@ def editar_empresa():
 
 
 
-cadastrar_produto()
+consultar_empresas() 
 
 
 
