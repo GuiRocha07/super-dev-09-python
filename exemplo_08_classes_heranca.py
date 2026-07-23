@@ -54,12 +54,8 @@ Criar uma classe Aluno com os seguints dados:
 class Pessoa:
 
     # Construtor
-    def __init__(
-        self,
-        nome: str,
-        telefone: str,
-        email: str
-    ):
+    def __init__(self, nome: str, telefone: str, email: str):
+        
         self.nome = nome
         self.telefone = telefone
         self.email = email
@@ -74,7 +70,7 @@ class Pessoa:
 
 class Professor(Pessoa):
 
-    # Construtor
+    # Construtor 
     def __init__(
         self,
         nome: str,
@@ -131,19 +127,19 @@ class Aluno(Pessoa):
 def exemplo_heranca():
 
     professor = Professor(
-        "Carlos",
+        "Francisco",
         "4799999-1111",
-        "carlos@email.com",
-        5500
+        "francisco@email.com",
+        15500
     )
 
     aluno = Aluno(
         "Guilherme",
         "4798888-2222",
         "guilherme@email.com",
-        8.5,
-        7.0,
-        9.5
+        7.5,
+        9.0,
+        7.5
     )
 
     professor.apresentar_dados()
@@ -152,4 +148,106 @@ def exemplo_heranca():
     aluno.apresentar_media()
 
 
-exemplo_heranca()
+
+class Carro:
+
+    # Construtor
+    def __init__(self, marca: str, modelo: str):
+        self.marca = marca
+        self.modelo = modelo
+
+    def apresentar_dados(self):
+        print("===== CARRO =====")
+        print(f"Marca: {self.marca}")
+        print(f"Modelo: {self.modelo}")
+        print()
+
+
+class CarroEsportivo(Carro):
+
+    # Construtor
+    def __init__(self, marca: str, modelo: str, velocidade_maxima: int):
+        super().__init__(marca, modelo)
+        self.velocidade_maxima = velocidade_maxima
+
+    def apresentar_dados(self):
+        print("===== CARRO ESPORTIVO =====")
+        print(f"Marca: {self.marca}")
+        print(f"Modelo: {self.modelo}")
+        print(f"Velocidade Máxima: {self.velocidade_maxima} km/h")
+        print()
+
+
+class CarroUtilitario(Carro):
+
+    # Construtor
+    def __init__(self, marca: str, modelo: str, capacidade_carga: int):
+        super().__init__(marca, modelo)
+        self.capacidade_carga = capacidade_carga
+
+    def apresentar_dados(self):
+        print("===== CARRO UTILITÁRIO =====")
+        print(f"Marca: {self.marca}")
+        print(f"Modelo: {self.modelo}")
+        print(f"Capacidade de carga: {self.capacidade_carga} kg")
+        print()
+
+
+class Ferrari(CarroEsportivo):
+
+    # Construtor
+    def __init__(
+        self,
+        marca: str,
+        modelo: str,
+        velocidade_maxima: int,
+        cor: str
+    ):
+        super().__init__(marca, modelo, velocidade_maxima)
+        self.cor = cor
+
+    def apresentar_dados(self):
+        print("===== FERRARI =====")
+        print(f"Marca: {self.marca}")
+        print(f"Modelo: {self.modelo}")
+        print(f"Velocidade Máxima: {self.velocidade_maxima} km/h")
+        print(f"Cor: {self.cor}")
+        print()
+
+
+def exemplo_carros():
+
+    carro = Carro(
+        "Volkswagen",
+        "Gol"
+    )
+
+    esportivo = CarroEsportivo(
+        "Porsche",
+        "911",
+        330
+    )
+
+    utilitario = CarroUtilitario(
+        "Fiat",
+        "Strada",
+        720
+    )
+
+    ferrari = Ferrari(
+        "Ferrari",
+        "F8 Tributo",
+        340,
+        "Vermelha"
+    )
+
+    carro.apresentar_dados()
+    esportivo.apresentar_dados()
+    utilitario.apresentar_dados()
+    ferrari.apresentar_dados()
+
+
+exemplo_carros()
+
+
+
