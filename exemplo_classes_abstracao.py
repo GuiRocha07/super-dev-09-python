@@ -1,7 +1,14 @@
 from abc import ABC, abstractmethod
 from math import pi
 
+"""
+def somar(numero1: int, numero2: int) -> int:
+    return numero1 + numero2
 
+# Overload: (python n tem suporte)
+def somar(numero1: int, numero2: int, numero3: int) -> int:
+    return numero1 + numero2 + numero3
+"""
 # (......) Herança 
 class FormaGeometrica(ABC):
     @abstractmethod
@@ -32,4 +39,5 @@ print("Área do círculo: ", Circulo.calcular_area())
 
 quadrado = Quadrado(4)
 print("Área do quadrado: ", quadrado.calcular_area())
+
         
